@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MaMart - Satu Platform, Sejuta Solusi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-preloader" id="page-preloader" data-preloader aria-hidden="true">
+      <div class="preloader-stage">
+        <img
+          class="preloader-logo"
+          src="./assets/affinity/mamart-wordmark-white.svg"
+          alt=""
+          width="320"
+          height="84"
+        />
+        <div class="preloader-mascots">
+          <img src="./assets/affinity/mascot-buyer.png" alt="" width="48" height="48" />
+          <img src="./assets/affinity/mascot-seller.png" alt="" width="48" height="48" />
+          <img src="./assets/affinity/mascot-driver.png" alt="" width="48" height="48" />
+          <img src="./assets/affinity/mascot-admin.png" alt="" width="48" height="48" />
+        </div>
+        <p class="preloader-tagline">Satu Platform, Sejuta Solusi</p>
+        <div class="preloader-progress-row">
+          <div class="preloader-bar" aria-hidden="true">
+            <span class="preloader-seg" style="background: #59c74a"></span>
+            <span class="preloader-seg" style="background: #ff8c01"></span>
+            <span class="preloader-seg" style="background: #f5ce04"></span>
+            <span class="preloader-seg" style="background: #07c1f2"></span>
+            <span class="preloader-sweep" id="preloader-sweep"></span>
+          </div>
+          <span class="preloader-percent" id="preloader-percent">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+    <header class="site-topbar">
+      <div class="container topbar-row">
+        <a class="brand-mark" href="#top" aria-label="MaMart Beranda Showcase">
+          <img src="./assets/affinity/mamart-wordmark-white.svg" alt="MaMart" width="128" height="34" />
+        </a>
+
+        <nav class="topbar-nav" aria-label="Navigasi showcase">
+          <a href="#empat-mode">4 Aktor</a>
+          <a href="#pilih-role">Pilih Role</a>
+          <a href="#ruang-kerja">Ruang Kerja</a>
+          <a href="#etalase">Etalase</a>
+          <a href="#alur-sistem">Flow</a>
+          <a href="#live-sandbox">Live Demo</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <a class="btn btn-white btn-sm" href="#live-sandbox">Live Prototype</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-open"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="scroll-progress-bar" aria-hidden="true">
+        <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+      </div>
+    </header>
+
+    <div class="drawer-backdrop" id="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Menu navigasi showcase" hidden>
+      <div class="drawer-panel">
+        <div class="drawer-head">
+          <strong>Navigasi MaMart</strong>
+          <button type="button" class="btn btn-outline-dark btn-sm" id="mobile-menu-close">Tutup</button>
+        </div>
+        <nav class="drawer-links" aria-label="Daftar bagian">
+          <a href="#empat-mode">4 Aktor Utama</a>
+          <a href="#pilih-role">Pilih Role Anda</a>
+          <a href="#ruang-kerja">4 Ruang Kerja</a>
+          <a href="#etalase">Etalase Utama</a>
+          <a href="#alur-sistem">End-to-End Flow</a>
+          <a href="#live-sandbox">Live Prototype</a>
+        </nav>
+        <a class="btn btn-cobalt btn-full" href="#live-sandbox">Jalankan Live Prototype</a>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <section class="hero-cobalt" id="top">
+        <div class="hero-ambient-glow" aria-hidden="true"></div>
+        <div class="container hero-center">
+          <h1 class="hero-logo-heading hero-stagger hero-stagger-1">
+            <img
+              id="hero-logo-img"
+              src="./assets/affinity/mamart-wordmark-white.svg"
+              alt="MaMart"
+              width="520"
+              height="136"
+              fetchpriority="high"
+            />
+          </h1>
+          <p class="hero-tagline hero-stagger hero-stagger-2">Satu Platform, Sejuta Solusi</p>
+
+          <div class="hero-cta-row hero-stagger hero-stagger-3">
+            <a class="btn btn-white" href="#empat-mode">Eksplorasi 4 Mode</a>
+            <a class="btn btn-outline-white" href="#live-sandbox">Coba Live Prototype</a>
+          </div>
+        </div>
+
+        <div class="color-ribbon" role="group" aria-label="Pilih cepat warna peran MaMart">
+          <button type="button" class="ribbon-seg" data-ribbon-role="buyer" style="--seg-color: #59c74a">
+            <span>Buyer</span>
+          </button>
+          <button type="button" class="ribbon-seg" data-ribbon-role="seller" style="--seg-color: #ff8c01">
+            <span>Seller</span>
+          </button>
+          <button type="button" class="ribbon-seg" data-ribbon-role="driver" style="--seg-color: #f5ce04">
+            <span>Driver</span>
+          </button>
+          <button type="button" class="ribbon-seg" data-ribbon-role="admin" style="--seg-color: #07c1f2">
+            <span>Admin</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="band-cobalt" id="empat-mode">
+        <div class="container">
+          <div class="band-head-center" data-reveal>
+            <h2>MaMart, platform all-in-one terpadu<br />yang menyatukan 4 aktor utama</h2>
+            <p class="band-sub-light">
+              Klik karakter maskot di bawah untuk memicu animasi aksi dan meninjau ruang kerja masing-masing peran.
+            </p>
+          </div>
+
+          <div class="mascot-quad" role="tablist" aria-label="Pilih mode karakter MaMart" data-reveal style="--reveal-delay: 80ms">
+            <button
+              type="button"
+              role="tab"
+              class="mascot-trigger mascot-left active"
+              aria-selected="true"
+              aria-pressed="true"
+              data-mode="buyer"
+              style="--role-accent: #59c74a"
+            >
+              <span class="mascot-label">Buyer</span>
+              <span class="mascot-stage mascot-stage-buyer">
+                <span class="mascot-glow" aria-hidden="true"></span>
+                <span class="mascot-ring" aria-hidden="true"></span>
+                <span class="mascot-ring mascot-ring-2" aria-hidden="true"></span>
+                <span class="mascot-ring mascot-ring-3" aria-hidden="true"></span>
+                <img src="./assets/affinity/mascot-buyer.png" alt="Maskot Buyer MaMart" width="168" height="168" />
+                <span class="mascot-burst" aria-hidden="true">
+                  <span>+1 Keranjang</span>
+                  <span>HEMAT10K</span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              class="mascot-trigger mascot-right"
+              aria-selected="false"
+              aria-pressed="false"
+              data-mode="seller"
+              style="--role-accent: #ff8c01"
+            >
+              <span class="mascot-stage mascot-stage-seller">
+                <span class="mascot-glow" aria-hidden="true"></span>
+                <span class="mascot-ring" aria-hidden="true"></span>
+                <span class="mascot-ring mascot-ring-2" aria-hidden="true"></span>
+                <span class="mascot-ring mascot-ring-3" aria-hidden="true"></span>
+                <img src="./assets/affinity/mascot-seller.png" alt="Maskot Seller MaMart" width="168" height="168" />
+                <span class="mascot-burst" aria-hidden="true">
+                  <span>Pesanan Masuk</span>
+                  <span>Siap Dikemas</span>
+                </span>
+              </span>
+              <span class="mascot-label">Seller</span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              class="mascot-trigger mascot-left"
+              aria-selected="false"
+              aria-pressed="false"
+              data-mode="driver"
+              style="--role-accent: #f5ce04"
+            >
+              <span class="mascot-label">Driver</span>
+              <span class="mascot-stage mascot-stage-driver">
+                <span class="mascot-glow" aria-hidden="true"></span>
+                <span class="mascot-ring" aria-hidden="true"></span>
+                <span class="mascot-ring mascot-ring-2" aria-hidden="true"></span>
+                <span class="mascot-speed-lines" aria-hidden="true"></span>
+                <img src="./assets/affinity/mascot-driver.png" alt="Maskot Driver MaMart" width="168" height="168" />
+                <span class="mascot-burst" aria-hidden="true">
+                  <span>Paket Dijemput</span>
+                  <span>Otw Alamat</span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              class="mascot-trigger mascot-right"
+              aria-selected="false"
+              aria-pressed="false"
+              data-mode="admin"
+              style="--role-accent: #07c1f2"
+            >
+              <span class="mascot-stage mascot-stage-admin">
+                <span class="mascot-glow" aria-hidden="true"></span>
+                <span class="mascot-ring" aria-hidden="true"></span>
+                <span class="mascot-ring mascot-ring-2" aria-hidden="true"></span>
+                <span class="mascot-ring mascot-ring-3" aria-hidden="true"></span>
+                <img src="./assets/affinity/mascot-admin.png" alt="Maskot Admin MaMart" width="168" height="168" />
+                <span class="mascot-burst" aria-hidden="true">
+                  <span>SLA Aman</span>
+                  <span>Toko Verified</span>
+                </span>
+              </span>
+              <span class="mascot-label">Admin</span>
+            </button>
+          </div>
+
+          <div class="mode-reveal-card" id="mode-reveal-stage" aria-live="polite" data-reveal style="--reveal-delay: 140ms">
+            <div class="reveal-accent-bar" id="mode-accent-bar" style="background: #59c74a"></div>
+            <div class="reveal-grid">
+              <div class="reveal-copy">
+                <div class="reveal-chip-row">
+                  <span class="role-badge-dark" id="mode-badge" style="background: #59c74a; color: #0f172a">Mode Buyer</span>
+                </div>
+                <h3 id="mode-title">Belanja Cepat dari Katalog hingga Lacak Pengiriman</h3>
+                <p id="mode-desc">
+                  Pembeli menjelajahi Product Listing bergaya Tokopedia/Blibli, memasukkan produk ke keranjang lewat toast pintas, menerapkan voucher HEMAT10K, dan memantau 4 tahap pengantaran.
+                </p>
+                <div class="reveal-actions">
+                  <a class="btn btn-cobalt btn-sm" href="#live-sandbox">Uji Mode Ini di Live Sandbox</a>
+                </div>
+              </div>
+
+              <div class="reveal-screen-wrap">
+                <img
+                  id="mode-reveal-img"
+                  src="./assets/affinity/dashboard-buyer.png"
+                  alt="Pratinjau ruang kerja Buyer MaMart"
+                  width="1200"
+                  height="853"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band-role-light" id="pilih-role">
+        <div class="container">
+          <div class="role-sheet-panel" data-reveal>
+            <h2>Pilih Role Anda!</h2>
+
+            <div class="role-card-grid">
+              <article class="role-pick-card" data-reveal>
+                <img src="./assets/affinity/mascot-buyer.png" alt="Maskot Buyer" width="108" height="108" />
+                <div class="role-pick-body">
+                  <h3>Buyer</h3>
+                  <p>Temukan berbagai produk berkualitas dari penjual terpercaya di sekitar Anda. Belanja dengan mudah, aman, dan dapatkan penawaran menarik.</p>
+                </div>
+              </article>
+
+              <article class="role-pick-card" data-reveal style="--reveal-delay: 70ms">
+                <img src="./assets/affinity/mascot-seller.png" alt="Maskot Seller" width="108" height="108" />
+                <div class="role-pick-body">
+                  <h3>Seller</h3>
+                  <p>Kelola toko, atur produk, dan jangkau lebih banyak pelanggan di sekitar Anda. Mulai berjualan dan tingkatkan penjualan Anda secara efisien.</p>
+                </div>
+              </article>
+
+              <article class="role-pick-card" data-reveal style="--reveal-delay: 140ms">
+                <img src="./assets/affinity/mascot-driver.png" alt="Maskot Driver" width="108" height="108" />
+                <div class="role-pick-body">
+                  <h3>Driver</h3>
+                  <p>Ambil pengantaran lokal dengan rute yang jelas, mulai dari penjemputan hingga paket sampai ke tangan pembeli.</p>
+                </div>
+              </article>
+
+              <article class="role-pick-card" data-reveal style="--reveal-delay: 210ms">
+                <img src="./assets/affinity/mascot-admin.png" alt="Maskot Admin" width="108" height="108" />
+                <div class="role-pick-body">
+                  <h3>Admin</h3>
+                  <p>Verifikasi toko, terbitkan voucher promosi, dan pantau ketepatan pengantaran di seluruh ekosistem MaMart.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band-cobalt" id="ruang-kerja">
+        <div class="container">
+          <div class="band-head-center" data-reveal>
+            <h2>Beda Peran, Beda Ruang Kerja.<br />Namun Tetap Satu Ekosistem.</h2>
+            <p class="band-sub-light">
+              Klik salah satu kartu dashboard di bawah untuk melihat tampilan penuhnya.
+            </p>
+          </div>
+
+          <div class="workspace-gallery">
+            <button type="button" class="workspace-shot-card" data-lightbox="buyer" data-reveal>
+              <div class="shot-frosted-plate">
+                <div class="shot-frame">
+                  <img src="./assets/affinity/dashboard-buyer.png" alt="Layar Dashboard Buyer MaMart" width="1200" height="853" />
+                </div>
+              </div>
+              <span class="shot-sticker">
+                <img src="./assets/affinity/badge-1.png" alt="" width="94" height="94" />
+              </span>
+              <span class="shot-zoom-hint">Klik untuk perbesar</span>
+            </button>
+
+            <button type="button" class="workspace-shot-card" data-lightbox="seller" data-reveal style="--reveal-delay: 80ms">
+              <div class="shot-frosted-plate">
+                <div class="shot-frame">
+                  <img src="./assets/affinity/dashboard-seller.png" alt="Layar Dashboard Seller MaMart" width="1200" height="853" />
+                </div>
+              </div>
+              <span class="shot-sticker">
+                <img src="./assets/affinity/badge-2.png" alt="" width="94" height="94" />
+              </span>
+              <span class="shot-zoom-hint">Klik untuk perbesar</span>
+            </button>
+
+            <button type="button" class="workspace-shot-card" data-lightbox="driver" data-reveal style="--reveal-delay: 140ms">
+              <div class="shot-frosted-plate">
+                <div class="shot-frame">
+                  <img src="./assets/affinity/dashboard-driver.png" alt="Layar Dashboard Driver MaMart" width="1200" height="853" />
+                </div>
+              </div>
+              <span class="shot-sticker">
+                <img src="./assets/affinity/badge-3.png" alt="" width="94" height="94" />
+              </span>
+              <span class="shot-zoom-hint">Klik untuk perbesar</span>
+            </button>
+
+            <button type="button" class="workspace-shot-card" data-lightbox="admin" data-reveal style="--reveal-delay: 200ms">
+              <div class="shot-frosted-plate">
+                <div class="shot-frame">
+                  <img src="./assets/affinity/dashboard-admin.jpg" alt="Layar Dashboard Admin MaMart" width="685" height="488" />
+                </div>
+              </div>
+              <span class="shot-sticker">
+                <img src="./assets/affinity/badge-4.png" alt="" width="94" height="94" />
+              </span>
+              <span class="shot-zoom-hint">Klik untuk perbesar</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="band-cobalt band-laptop-section" id="etalase">
+        <div class="container">
+          <div class="laptop-showcase-stage" data-reveal>
+            <button type="button" class="float-sticker float-tl" data-float-role="buyer" aria-label="Stiker maskot Buyer">
+              <img src="./assets/affinity/mascot-buyer.png" alt="" width="144" height="144" />
+            </button>
+            <button type="button" class="float-sticker float-tr" data-float-role="driver" aria-label="Stiker maskot Driver">
+              <img src="./assets/affinity/mascot-driver.png" alt="" width="144" height="144" />
+            </button>
+            <button type="button" class="float-sticker float-mr" data-float-role="admin" aria-label="Stiker maskot Admin">
+              <img src="./assets/affinity/mascot-admin.png" alt="" width="144" height="144" />
+            </button>
+            <button type="button" class="float-sticker float-bl" data-float-role="seller" aria-label="Stiker maskot Seller">
+              <img src="./assets/affinity/mascot-seller.png" alt="" width="144" height="144" />
+            </button>
+
+            <div class="affinity-laptop-cascade">
+              <img
+                class="macbook-hero-mockup"
+                src="./assets/affinity/macbook-air-13.png"
+                alt="Mockup MacBook Air menampilkan beranda MaMart"
+                width="1400"
+                height="824"
+              />
+              <div class="cascade-frosted-backdrop">
+                <div class="cascade-listing-frame">
+                  <img
+                    src="./assets/affinity/product-listing-full.jpg"
+                    alt="Tampilan lengkap halaman Product Listing MaMart"
+                    width="1175"
+                    height="2101"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band-cobalt band-flow" id="alur-sistem">
+        <div class="container">
+          <div class="band-head-center" data-reveal>
+            <h2>End-to-End Flow</h2>
+            <p class="band-sub-light">
+              Klik tombol simulasi atau pilih salah satu peran untuk melihat alur transaksi dari awal hingga pengawasan Admin.
+            </p>
+            <div class="flow-cta-wrap">
+              <button type="button" class="btn btn-white btn-sm" id="flow-sim-btn">Putar Simulasi Alur</button>
+            </div>
+            <div class="flow-status-banner" id="flow-status-banner" aria-live="polite">
+              <span>Status Alur: Siap disimulasikan dari Buyer checkout hingga Admin memastikan semua aman.</span>
+            </div>
+          </div>
+
+          <div class="flow-diagram" id="flow-diagram" data-reveal style="--reveal-delay: 80ms">
+            <div class="flow-admin-row">
+              <button type="button" class="flow-node" data-flow-step="admin" style="--node-accent: #07c1f2">
+                <img class="flow-node-mascot" src="./assets/affinity/mascot-admin.png" alt="Maskot Admin" width="110" height="110" />
+                <strong>Admin memastikan<br />semua aman</strong>
+                <code>reassignDriver()</code>
+              </button>
+            </div>
+
+            <div class="flow-connector-down" aria-hidden="true">
+              <svg width="24" height="44" viewBox="0 0 24 44" fill="none">
+                <path class="flow-svg-path" d="M12 2V40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M6 34l6 6 6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <div class="flow-bottom-row">
+              <button type="button" class="flow-node" data-flow-step="buyer" style="--node-accent: #59c74a">
+                <img class="flow-node-mascot" src="./assets/affinity/mascot-buyer.png" alt="Maskot Buyer" width="110" height="110" />
+                <strong>Buyer<br />checkout</strong>
+                <code>checkoutOrder()</code>
+              </button>
+
+              <span class="flow-arrow-svg" aria-hidden="true">
+                <svg width="48" height="24" viewBox="0 0 48 24" fill="none">
+                  <path class="flow-svg-path" d="M2 12H42" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" />
+                  <path d="M35 5l7 7-7 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+
+              <button type="button" class="flow-node" data-flow-step="seller" style="--node-accent: #ff8c01">
+                <img class="flow-node-mascot" src="./assets/affinity/mascot-seller.png" alt="Maskot Seller" width="110" height="110" />
+                <strong>Seller menerima<br />pesanan</strong>
+                <code>processSellerOrder()</code>
+              </button>
+
+              <span class="flow-arrow-svg" aria-hidden="true">
+                <svg width="48" height="24" viewBox="0 0 48 24" fill="none">
+                  <path class="flow-svg-path" d="M2 12H42" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" />
+                  <path d="M35 5l7 7-7 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+
+              <button type="button" class="flow-node" data-flow-step="driver" style="--node-accent: #f5ce04">
+                <img class="flow-node-mascot" src="./assets/affinity/mascot-driver.png" alt="Maskot Driver" width="110" height="110" />
+                <strong>Driver menerima<br />info penjemputan</strong>
+                <code>claimDriverJob()</code>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band-cobalt band-sandbox-cobalt" id="live-sandbox">
+        <div class="container">
+          <div class="sandbox-floating-sheet" data-reveal>
+            <div class="sandbox-ribbon-top" aria-hidden="true">
+              <span style="background: #59c74a"></span>
+              <span style="background: #ff8c01"></span>
+              <span style="background: #f5ce04"></span>
+              <span style="background: #07c1f2"></span>
+            </div>
+            <div class="sandbox-sheet-inner">
+              <div class="sandbox-head">
+                <div>
+                  <h2>Uji Prototipe Web MaMart Langsung</h2>
+                  <p>
+                    Terhubung langsung ke aplikasi React 18 di <code id="sandbox-url-display">http://127.0.0.1:4173/</code>. Coba seluruh alur Buyer, Seller, Driver, dan Admin secara nyata.
+                  </p>
+                </div>
+                <div class="sandbox-actions">
+                  <button type="button" class="btn btn-cobalt" id="launch-sandbox-btn">Jalankan Live Prototype di Sini</button>
+                  <a class="btn btn-outline-dark" id="open-sandbox-tab" href="http://127.0.0.1:4173/" target="_blank" rel="noopener noreferrer">
+                    Buka di Tab Baru
+                  </a>
+                </div>
+              </div>
+
+              <div class="sandbox-box" id="sandbox-container">
+                <div class="sandbox-idle" id="sandbox-idle">
+                  <div class="sandbox-missions">
+                    <div class="mission-card">
+                      <span class="mission-step">Misi 01</span>
+                      <strong>Checkout &amp; Voucher</strong>
+                      <p>Tambahkan produk dari beranda Product Listing, lalu gunakan kode <code>HEMAT10K</code> saat checkout.</p>
+                    </div>
+                    <div class="mission-card">
+                      <span class="mission-step">Misi 02</span>
+                      <strong>Beralih ke Seller Centre</strong>
+                      <p>Klik menu akun <code>griselda_maha</code> di kanan atas untuk tambah produk atau proses pesanan.</p>
+                    </div>
+                    <div class="mission-card">
+                      <span class="mission-step">Misi 03</span>
+                      <strong>Driver &amp; Panel Admin</strong>
+                      <p>Klaim tugas pengantaran sebagai Driver, lalu cek pengawasan SLA di Panel Admin.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sandbox-active" id="sandbox-active" hidden>
+                  <div class="sandbox-toolbar">
+                    <div class="toggle-group" role="group" aria-label="Pilih ukuran layar preview">
+                      <button type="button" class="toggle-btn active" id="view-desktop-btn">Desktop</button>
+                      <button type="button" class="toggle-btn" id="view-mobile-btn">Mobile 375px</button>
+                    </div>
+                    <div class="sandbox-toolbar-right">
+                      <a class="btn btn-outline-dark btn-sm" id="open-sandbox-tab-active" href="http://127.0.0.1:4173/" target="_blank" rel="noopener noreferrer">
+                        Buka Tab Penuh
+                      </a>
+                      <button type="button" class="btn btn-outline-dark btn-sm" id="close-sandbox-btn">Tutup Preview</button>
+                    </div>
+                  </div>
+                  <div class="sandbox-frame-wrap" id="sandbox-frame-wrap"></div>
+                </div>
+              </div>
+
+              <div class="honest-notes">
+                <div>
+                  <h3>Terverifikasi</h3>
+                  <p>4 ruang kerja peran terhubung, build Vite bersih, diuji pada desktop 1280x800 dan mobile 375x812 dengan 0 console error serta 0 horizontal overflow.</p>
+                </div>
+                <div>
+                  <h3>Batasan Simulasi</h3>
+                  <p>Data produk, keranjang, dan saldo dompet berjalan di client-side state (<code>MaMartContext</code>), belum terhubung ke backend produksi atau payment gateway nyata.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="closing-showcase">
+      <div class="closing-collage" data-reveal>
+        <div class="collage-left">
+          <img
+            class="collage-photo"
+            src="./assets/affinity/mockup-desk-macbook.jpg"
+            alt="Mockup laptop MaMart di atas meja kerja"
+            width="1500"
+            height="1125"
+          />
+          <img class="collage-sticker sticker-seller" src="./assets/affinity/mascot-seller.png" alt="" width="118" height="118" aria-hidden="true" />
+          <img class="collage-sticker sticker-driver" src="./assets/affinity/mascot-driver.png" alt="" width="64" height="64" aria-hidden="true" />
+          <img class="collage-sticker sticker-buyer" src="./assets/affinity/mascot-buyer.png" alt="" width="132" height="132" aria-hidden="true" />
+        </div>
+
+        <div class="collage-right">
+          <div class="collage-poster-wrap">
+            <img
+              class="collage-photo"
+              src="./assets/affinity/mockup-a3-poster.jpg"
+              alt="Mockup poster berbingkai kayu MaMart"
+              width="1100"
+              height="733"
+            />
+            <img class="collage-sticker sticker-admin" src="./assets/affinity/mascot-admin.png" alt="" width="88" height="88" aria-hidden="true" />
+          </div>
+
+          <div class="collage-brand-panel">
+            <img
+              class="closing-wordmark"
+              src="./assets/affinity/mamart-wordmark-white.svg"
+              alt="Logo MaMart"
+              width="320"
+              height="84"
+            />
+            <p>Satu Platform, Sejuta Solusi</p>
+            <div class="closing-links">
+              <a href="#top">Atas</a>
+              <a href="#empat-mode">4 Aktor</a>
+              <a href="#live-sandbox">Live Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mosaic-strip" aria-hidden="true">
+        <div class="mosaic-cell"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell mosaic-faint"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell mosaic-faint"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell mosaic-faint"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell mosaic-faint"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell mosaic-faint"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell mosaic-faint"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+        <div class="mosaic-cell"><img src="./assets/affinity/mosaic-tile-group138.png" alt="" width="148" height="148" /></div>
+      </div>
+    </footer>
+
+    <div class="lightbox-backdrop" id="screen-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-card">
+        <div class="lightbox-head">
+          <div>
+            <strong id="lightbox-title">Dashboard Ruang Kerja</strong>
+          </div>
+          <button type="button" class="btn btn-outline-dark btn-sm" id="lightbox-close">Tutup</button>
+        </div>
+        <div class="lightbox-body">
+          <img id="lightbox-img" src="./assets/affinity/dashboard-buyer.png" alt="Pratinjau layar" width="1200" height="853" />
+        </div>
+      </div>
+    </div>
+
+    <script src="./case-study.js"></script>
+  </body>
+</html>
