@@ -330,7 +330,6 @@ document.addEventListener('DOMContentLoaded', () => {
         activeIframe.src = LIVE_DEMO_URL;
         activeIframe.title = 'Prototipe Interaktif MaMart';
         activeIframe.className = 'sandbox-iframe';
-        activeIframe.loading = 'lazy';
         frameWrap.appendChild(activeIframe);
       }
       sandboxIdle.hidden = true;
