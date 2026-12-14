@@ -182,7 +182,7 @@ export default function Header() {
             aria-label="Beranda MaMart"
           >
             <span className="brand-mark-wrap">
-              <img src="/assets/logo-white.png" alt="" width="34" height="40" />
+              <img src="./assets/logo-white.png" alt="" width="34" height="40" />
             </span>
             <span className="brand-text-group">
               <span className="brand-wordmark">MaMart</span>

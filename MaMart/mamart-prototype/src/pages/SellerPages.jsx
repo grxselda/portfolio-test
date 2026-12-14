@@ -186,7 +186,7 @@ export function TambahEditProdukPage() {
     normalPrice: editing?.normalPrice ?? 28000,
     price: editing?.price ?? 16000,
     description: editing?.description || '',
-    image: editing?.image || '/assets/raw-honey.png'
+    image: editing?.image || './assets/raw-honey.png'
   });
   const [error, setError] = useState('');
 
@@ -231,10 +231,10 @@ export function TambahEditProdukPage() {
                 Pilih Foto dari Aset MaMart
               </label>
               <select id="prod-img" className="field-select" value={form.image} onChange={e => setForm({ ...form, image: e.target.value })}>
-                <option value="/assets/raw-honey.png">Raw Honey Multiflora</option>
-                <option value="/assets/emina.png">Emina Sun Battle Bright</option>
-                <option value="/assets/kecap-bango.png">Kecap Bango 685G x 6</option>
-                <option value="/assets/presto.png">Presto Baja Tahan Karat</option>
+                <option value="./assets/raw-honey.png">Raw Honey Multiflora</option>
+                <option value="./assets/emina.png">Emina Sun Battle Bright</option>
+                <option value="./assets/kecap-bango.png">Kecap Bango 685G x 6</option>
+                <option value="./assets/presto.png">Presto Baja Tahan Karat</option>
               </select>
             </div>
           </div>

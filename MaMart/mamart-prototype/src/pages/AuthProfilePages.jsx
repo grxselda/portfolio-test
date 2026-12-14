@@ -22,7 +22,7 @@ export function LoginPage() {
     <div style={{ background: 'var(--brand-blue)', minHeight: 'calc(100vh - 76px)', padding: '48px 0' }}>
       <div className="container grid-2" style={{ alignItems: 'center', gap: 36 }}>
         <div style={{ color: '#ffffff' }}>
-          <img src="/assets/logo-white.png" alt="Logo MaMart" width="64" height="76" style={{ marginBottom: 16 }} />
+          <img src="./assets/logo-white.png" alt="Logo MaMart" width="64" height="76" style={{ marginBottom: 16 }} />
           <h1 style={{ margin: '0 0 12px', fontSize: 36, lineHeight: 1.25 }}>MaMart, platform belanja dan jualan lokal untuk Anda</h1>
           <p style={{ margin: 0, color: '#ebf2ff', fontSize: 16 }}>
             Masuk dengan satu akun untuk mengakses mode Buyer, Seller, Driver, atau Admin.
@@ -86,7 +86,7 @@ export function RegisterPage() {
     <div style={{ background: 'var(--brand-blue)', minHeight: 'calc(100vh - 76px)', padding: '48px 0' }}>
       <div className="container grid-2" style={{ alignItems: 'center', gap: 36 }}>
         <div style={{ color: '#ffffff' }}>
-          <img src="/assets/logo-white.png" alt="Logo MaMart" width="64" height="76" style={{ marginBottom: 16 }} />
+          <img src="./assets/logo-white.png" alt="Logo MaMart" width="64" height="76" style={{ marginBottom: 16 }} />
           <h1 style={{ margin: '0 0 12px', fontSize: 36, lineHeight: 1.25 }}>Buat Akun MaMart</h1>
           <p style={{ margin: 0, color: '#ebf2ff', fontSize: 16 }}>
             Satu akun untuk belanja kebutuhan harian, membuka toko, atau mengantar pesanan lokal.
@@ -138,10 +138,10 @@ export function RegisterPage() {
 export function RoleSelectionPage() {
   const { switchRole } = useMaMart();
   const roles = [
-    { role: 'Buyer', desc: 'Temukan dan beli produk dari toko lokal tepercaya.', icon: '/assets/icon-buyer.png' },
-    { role: 'Seller', desc: 'Kembangkan tokomu, kelola produk, dan pantau pendapatan.', icon: '/assets/icon-seller.png' },
-    { role: 'Driver', desc: 'Ambil pengantaran lokal dan perbarui status paket secara langsung.', icon: '/assets/icon-driver.png' },
-    { role: 'Admin', desc: 'Kelola seluruh ekosistem marketplace dari satu dashboard.', icon: '/assets/icon-admin.png' }
+    { role: 'Buyer', desc: 'Temukan dan beli produk dari toko lokal tepercaya.', icon: './assets/icon-buyer.png' },
+    { role: 'Seller', desc: 'Kembangkan tokomu, kelola produk, dan pantau pendapatan.', icon: './assets/icon-seller.png' },
+    { role: 'Driver', desc: 'Ambil pengantaran lokal dan perbarui status paket secara langsung.', icon: './assets/icon-driver.png' },
+    { role: 'Admin', desc: 'Kelola seluruh ekosistem marketplace dari satu dashboard.', icon: './assets/icon-admin.png' }
   ];
 
   return (

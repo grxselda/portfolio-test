@@ -1,6 +1,6 @@
 document.documentElement.classList.add('js-motion');
 
-const LIVE_DEMO_URL = 'http://127.0.0.1:4173/';
+const LIVE_DEMO_URL = '../mamart-prototype/dist/index.html';
 
 const MODE_DATA = {
   buyer: {

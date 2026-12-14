@@ -193,7 +193,7 @@ export function HomePage() {
       sub: 'Belanja kebutuhan harian dari toko lokal terverifikasi dengan pengiriman cepat.',
       badge: 'Diskon s.d 70%',
       cta: 'Pesan Segera',
-      image: '/assets/promo-hero-basket.png',
+      image: './assets/promo-hero-basket.png',
       alt: 'Keranjang belanja promo bulanan MaMart',
       category: 'Semua'
     },
@@ -202,7 +202,7 @@ export function HomePage() {
       sub: 'Lengkapi stok pembersih dan perlengkapan rumah tangga dalam satu keranjang.',
       badge: 'Bundling Hemat',
       cta: 'Lihat Promo Cleaning',
-      image: '/assets/promo-cleaning.png',
+      image: './assets/promo-cleaning.png',
       alt: 'Paket produk kebersihan rumah MaMart',
       category: 'Cleaning'
     },
@@ -211,7 +211,7 @@ export function HomePage() {
       sub: 'Peralatan masak dan rak dapur pilihan siap antar ke alamat Anda.',
       badge: 'Diskon s.d 50%',
       cta: 'Belanja Kategori Home',
-      image: '/assets/promo-kitchen.png',
+      image: './assets/promo-kitchen.png',
       alt: 'Perlengkapan dapur promo MaMart',
       category: 'Home'
     }
@@ -358,7 +358,7 @@ export function HomePage() {
                   Pesan Segera
                 </button>
               </div>
-              <img src="/assets/promo-skincare.png" alt="Promo skincare MaMart" width="220" height="200" className="promo-bento-img" />
+              <img src="./assets/promo-skincare.png" alt="Promo skincare MaMart" width="220" height="200" className="promo-bento-img" />
             </div>
 
             <div className="promo-bento-mid">
@@ -374,7 +374,7 @@ export function HomePage() {
                     Pesan Segera
                   </button>
                 </div>
-                <img src="/assets/promo-cleaning.png" alt="Bundling kebutuhan rumah" width="130" height="130" className="promo-bento-img-sm" />
+                <img src="./assets/promo-cleaning.png" alt="Bundling kebutuhan rumah" width="130" height="130" className="promo-bento-img-sm" />
               </div>
 
               <div className="promo-bento-card promo-bento-wide">
@@ -389,7 +389,7 @@ export function HomePage() {
                     Pesan Segera
                   </button>
                 </div>
-                <img src="/assets/promo-kitchen.png" alt="Diskon peralatan dapur" width="130" height="130" className="promo-bento-img-sm" />
+                <img src="./assets/promo-kitchen.png" alt="Diskon peralatan dapur" width="130" height="130" className="promo-bento-img-sm" />
               </div>
             </div>
 
@@ -398,7 +398,7 @@ export function HomePage() {
                 <span style={{ fontSize: 18, fontWeight: 600 }}>Special</span>
                 <strong style={{ fontSize: 40, lineHeight: 1 }}>11.11</strong>
               </div>
-              <img src="/assets/promo-1111.png" alt="Promo Spesial 11.11 MaMart" width="190" height="190" className="promo-bento-img" />
+              <img src="./assets/promo-1111.png" alt="Promo Spesial 11.11 MaMart" width="190" height="190" className="promo-bento-img" />
               <button type="button" className="btn btn-full promo-cta-btn" onClick={() => goToCategory('Semua')}>
                 Pesan Segera
               </button>
@@ -433,7 +433,7 @@ export function HomePage() {
       <footer className="site-footer">
         <div className="container footer-inner">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <img src="/assets/logo-blue.png" alt="Logo MaMart" width="28" height="34" />
+            <img src="./assets/logo-blue.png" alt="Logo MaMart" width="28" height="34" />
             <span style={{ fontFamily: "'Cal Sans', 'Poppins', sans-serif", fontSize: 20, color: 'var(--brand-blue)' }}>MaMart</span>
             <span className="field-helper">Belanja, Jualan, dan Antar Pesanan Lokal</span>
           </div>
@@ -506,7 +506,7 @@ export function ProductDetailPage() {
               style={{ width: '100%', height: 340, objectFit: 'cover', borderRadius: 12, marginBottom: 12 }}
             />
             <div style={{ display: 'flex', gap: 10, marginBottom: 12 }}>
-              {[product.image, '/assets/kecap-bango.png', '/assets/presto.png'].map((img, i) => (
+              {[product.image, './assets/kecap-bango.png', './assets/presto.png'].map((img, i) => (
                 <button
                   key={i}
                   type="button"

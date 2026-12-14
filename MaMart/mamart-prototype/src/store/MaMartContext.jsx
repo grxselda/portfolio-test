@@ -303,7 +303,7 @@ export function MaMartProvider({ children }) {
         pickupAddress: 'Eli Sehat Bugar, Jakarta Timur',
         dropoffAddress: `${user.address}, Kota Jakarta`,
         itemsSummary: `${firstProd?.name || 'Produk MaMart'} (${totalQty} pcs)`,
-        image: firstProd?.image || '/assets/raw-honey.png',
+        image: firstProd?.image || './assets/raw-honey.png',
         total: subtotal,
         shippingFee,
         status: 'Diproses',
@@ -392,7 +392,7 @@ export function MaMartProvider({ children }) {
           city: 'Jakarta Timur',
           storeId: 'store-eli',
           storeName: 'Eli Sehat Bugar',
-          image: productInput.image || '/assets/raw-honey.png'
+          image: productInput.image || './assets/raw-honey.png'
         };
         setProducts(prev => [newProd, ...prev]);
         notify(`${newProd.name} ditambahkan ke etalase.`);
@@ -439,7 +439,7 @@ export function MaMartProvider({ children }) {
           pickupAddress: job.pickup,
           dropoffAddress: job.dropoff,
           itemsSummary: job.itemsSummary,
-          image: '/assets/raw-honey.png',
+          image: './assets/raw-honey.png',
           total: 32000,
           shippingFee: job.fee,
           status: 'Siap Dijemput',

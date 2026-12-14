@@ -24,7 +24,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Eli Sehat Bugar',
     stock: 100,
     status: 'Tayang',
-    image: '/assets/raw-honey.png',
+    image: './assets/raw-honey.png',
     description:
       'Madu multiflora murni dalam kemasan botol higienis dari Eli Sehat Bugar. Cocok untuk konsumsi harian, campuran minuman hangat, atau stok dapur keluarga.'
   },
@@ -41,7 +41,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Eli Sehat Bugar',
     stock: 85,
     status: 'Tayang',
-    image: '/assets/emina.png',
+    image: './assets/emina.png',
     description: 'Sunscreen harian ringan untuk melindungi kulit dari paparan sinar matahari.'
   },
   {
@@ -57,7 +57,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Toko Sembako Jaya',
     stock: 60,
     status: 'Tayang',
-    image: '/assets/kecap-bango.png',
+    image: './assets/kecap-bango.png',
     description: 'Paket hemat kecap manis kedelai hitam untuk kebutuhan dapur rumah tangga.'
   },
   {
@@ -73,7 +73,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Toko Sembako Jaya',
     stock: 24,
     status: 'Tinjau',
-    image: '/assets/hair-dryer.png',
+    image: './assets/hair-dryer.png',
     description: 'Pengering rambut ringkas dengan pengaturan suhu harian.'
   },
   {
@@ -89,7 +89,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Toko Sembako Jaya',
     stock: 40,
     status: 'Tayang',
-    image: '/assets/dr-kevin.png',
+    image: './assets/dr-kevin.png',
     description: 'Sepatu olahraga ringan dengan sol lentur untuk aktivitas harian.'
   },
   {
@@ -105,7 +105,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Toko Sembako Jaya',
     stock: 30,
     status: 'Tayang',
-    image: '/assets/han-river.png',
+    image: './assets/han-river.png',
     description: 'Peralatan dapur sirkulasi udara panas hemat listrik untuk rumah tangga.'
   },
   {
@@ -121,7 +121,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Eli Sehat Bugar',
     stock: 18,
     status: 'Tayang',
-    image: '/assets/presto.png',
+    image: './assets/presto.png',
     description: 'Panci presto berbahan baja tahan karat untuk memasak lebih cepat.'
   },
   {
@@ -137,7 +137,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Toko Sembako Jaya',
     stock: 22,
     status: 'Tayang',
-    image: '/assets/homedoki.png',
+    image: './assets/homedoki.png',
     description: 'Rak penyimpanan serbaguna untuk menata perlengkapan dapur.'
   },
   {
@@ -153,7 +153,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Eli Sehat Bugar',
     stock: 75,
     status: 'Tayang',
-    image: '/assets/deoxide.png',
+    image: './assets/deoxide.png',
     description: 'Deodoran anti keringat untuk menjaga kesegaran sepanjang hari.'
   },
   {
@@ -169,7 +169,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Eli Sehat Bugar',
     stock: 50,
     status: 'Tayang',
-    image: '/assets/barber-daily.png',
+    image: './assets/barber-daily.png',
     description: 'Sabun pembersih wajah untuk perawatan kulit berjerawat.'
   },
   {
@@ -185,7 +185,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Eli Sehat Bugar',
     stock: 90,
     status: 'Tayang',
-    image: '/assets/calcium.png',
+    image: './assets/calcium.png',
     description: 'Suplemen harian kalsium dan magnesium untuk menjaga kebugaran.'
   },
   {
@@ -201,7 +201,7 @@ export const INITIAL_PRODUCTS = [
     storeName: 'Toko Sembako Jaya',
     stock: 35,
     status: 'Tayang',
-    image: '/assets/task-stocky.png',
+    image: './assets/task-stocky.png',
     description: 'Tas harian praktis dengan bahan kanvas kuat.'
   }
 ];
@@ -233,7 +233,7 @@ export const INITIAL_ORDERS = [
     pickupAddress: 'Eli Sehat Bugar, Jakarta Timur',
     dropoffAddress: 'Jln. Dahlan Raya, Kota Jakarta',
     itemsSummary: 'Raw Honey Multiflora (2 pcs)',
-    image: '/assets/raw-honey.png',
+    image: './assets/raw-honey.png',
     total: 32000,
     shippingFee: 12000,
     status: 'Dikirim',
@@ -251,7 +251,7 @@ export const INITIAL_ORDERS = [
     pickupAddress: 'Eli Sehat Bugar, Jakarta Timur',
     dropoffAddress: 'Jln. Dahlan Raya, Kota Jakarta',
     itemsSummary: 'Raw Honey Multiflora (3 pcs)',
-    image: '/assets/raw-honey.png',
+    image: './assets/raw-honey.png',
     total: 48000,
     shippingFee: 12000,
     status: 'Diproses',
@@ -269,7 +269,7 @@ export const INITIAL_ORDERS = [
     pickupAddress: 'Eli Sehat Bugar, Jakarta Timur',
     dropoffAddress: 'Kota Jakarta',
     itemsSummary: 'Raw Honey Multiflora (1 pcs)',
-    image: '/assets/raw-honey.png',
+    image: './assets/raw-honey.png',
     total: 16000,
     shippingFee: 10000,
     status: 'Siap Dijemput',
@@ -287,7 +287,7 @@ export const INITIAL_ORDERS = [
     pickupAddress: 'Toko Sembako Jaya, Kota Jakarta',
     dropoffAddress: 'Jln. Dahlan Raya, Kota Jakarta',
     itemsSummary: 'Kecap Bango 685G x 6 (6 pcs)',
-    image: '/assets/kecap-bango.png',
+    image: './assets/kecap-bango.png',
     total: 96000,
     shippingFee: 12000,
     status: 'Selesai',
